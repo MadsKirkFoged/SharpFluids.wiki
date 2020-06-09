@@ -11,7 +11,7 @@ How to start:
 5) In your 'Program.cs' add to the top: using UnitsNet;
 6) Add in your main:
 
-`Fluid Water = new Fluid(FluidList.Water);`
-            `Water.UpdatePT(Pressure.FromBars(1.013), Temperature.FromDegreesCelsius(13));`
-            `Console.WriteLine("Density of water at 13°C: " + Water.RHO);`
-            `Console.ReadLine();`
+`Fluid Water = new Fluid(FluidList.Water);
+Water.UpdatePT(Pressure.FromBars(1.013), Temperature.FromDegreesCelsius(13));
+Console.WriteLine("Density of water at 13°C: " + Water.RHO);
+Console.ReadLine();`
