@@ -7,14 +7,14 @@ How to start:
 1) Create a new C# Console App(.NET Framework) project in Visual studio
 2) Right click your new project and press 'Manage NuGet Packages'
 3) Go to 'Browse' and search for 'SharpFluids' and press 'Install'
-4) In your 'Program.cs' add to the top: using SharpFluids;
-5) In your 'Program.cs' add to the top: using UnitsNet;
+4) In your 'Program.cs' add to the top: `using SharpFluids;`
+5) In your 'Program.cs' add to the top: `using UnitsNet;`
 6) Add in your main:
 
-`Fluid Water = new Fluid(FluidList.Water);
+`Fluid Water = new Fluid(FluidList.Water);`
 
-Water.UpdatePT(Pressure.FromBars(1.013), Temperature.FromDegreesCelsius(13));
+`Water.UpdatePT(Pressure.FromBars(1.013), Temperature.FromDegreesCelsius(13));`
 
-Console.WriteLine("Density of water at 13°C: " + Water.RHO);
+`Console.WriteLine("Density of water at 13°C: " + Water.RHO);`
 
-Console.ReadLine();`
+`Console.ReadLine();`
