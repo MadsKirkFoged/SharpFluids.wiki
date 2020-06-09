@@ -1,1 +1,1 @@
-22
+Right now we only run 32bit so make sure you have your compiler on x86 or 'Any CPU'
