@@ -18,3 +18,6 @@ How to start:
 `Console.WriteLine("Density of water at 13°C: " + Water.RHO);`
 
 `Console.ReadLine();`
+
+7) Press 'F5' or the green 'Start'
+
